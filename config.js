@@ -4,7 +4,7 @@
 
 const SITE_CONFIG = {
   // 1. كلمة السر لفتح الظرف
-  password: "love",
+  password: "5/12/2026",
 
   // 2. بيانات الظرف في البداية
   envelopeTopLabel: "LOVE",
