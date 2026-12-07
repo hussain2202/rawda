@@ -32,8 +32,8 @@ const SITE_CONFIG = {
   heroCoverImage: "cover.jpg", // صورة الخلفية الكبيرة في البداية
   counterSectionTitle: "بدايتنا 💞",
   // صيغة التاريخ: السنة-الشهر-اليومTالساعة:الدقيقة:الثانية
-  startDate: "2025-07-11T00:00:00",
-  startDateDisplayText: "💖 سوا من 11-07-2025 💖",
+  startDate: "2026-12-05T02:55:00",
+  startDateDisplayText: "💖 سوا من 05-12-2026 💖",
   counterFooterText: "❤️ كل ثانية بتعدي وانتِ في قلبي",
 
   // 5. قسم الذكريات والصور (تقدر تضيف أي عدد صور عاوزه هنا!)
@@ -41,7 +41,7 @@ const SITE_CONFIG = {
   memories: [
     {
       topTitle: "يوم ما قولتلك بحبك ❤️",
-      dateBadge: "📅 2026-11-08",
+      dateBadge: "📅 2026-12-05",
       image: "photo1.jpg",
       caption: "بحبك"
     },
