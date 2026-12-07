@@ -32,7 +32,7 @@ const SITE_CONFIG = {
   heroCoverImage: "cover.jpg", // صورة الخلفية الكبيرة في البداية
   counterSectionTitle: "بدايتنا 💞",
   // صيغة التاريخ: السنة-الشهر-اليومTالساعة:الدقيقة:الثانية
-  startDate: "2026-12-05 T02:55:00",
+  startDate: "2026-12-5T02:55:00",
   startDateDisplayText: "💖 سوا من 5-12-2026 💖",
   counterFooterText: "❤️ كل ثانية بتعدي وانتِ في قلبي",
 
